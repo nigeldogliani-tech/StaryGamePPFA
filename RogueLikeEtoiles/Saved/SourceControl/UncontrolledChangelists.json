@@ -123,6 +123,8 @@
 				"D:/projets/StaryGamePPFA/RogueLikeEtoiles/Content/Actors/Doors_Systeme/Levier.uasset",
 				"D:/projets/StaryGamePPFA/RogueLikeEtoiles/Content/Actors/star/BP_BlackStar.uasset",
 				"D:/projets/StaryGamePPFA/RogueLikeEtoiles/Content/Actors/star/BP_WhitStar.uasset",
+				"D:/projets/StaryGamePPFA/RogueLikeEtoiles/Content/PhysicsMaterial/PM_NoBounced.uasset",
+				"D:/projets/StaryGamePPFA/RogueLikeEtoiles/Content/Actors/PlateformeBreakone/BP_PlateformeBreakable.uasset",
 				"D:/projets/RogueLikeEtoiles/Content/SoundEffects/audiopapkin-ambient-soundscapes-007-space-atmosphere-304974.uasset",
 				"D:/projets/RogueLikeEtoiles/Content/SoundEffects/freesound_community-iron-door-opens-90828.uasset",
 				"D:/projets/RogueLikeEtoiles/Content/SoundEffects/liecio-diamond-found-190255.uasset",
